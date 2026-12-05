@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:51:32.610Z",
+  "generatedAt": "2026-12-05T17:52:43.951Z",
   "matches": [
     {
       "brand": "benandfrank",
@@ -7,9 +7,9 @@
       "adText": "Tus Ben & Frank hechos para ver(te) mejor\nPruébatelos en nuestro mágico probador virtual",
       "similarity": 0.86,
       "via": "slack",
-      "impressions": 29077272,
-      "ctr": 0.00471,
-      "score": 0.667
+      "impressions": 29297390,
+      "ctr": 0.00475,
+      "score": 0.668
     },
     {
       "brand": "benandfrank",
@@ -19,7 +19,7 @@
       "via": "figma-inbox",
       "impressions": 417853,
       "ctr": 0.00661,
-      "score": 0.785
+      "score": 0.78
     }
   ]
 }
